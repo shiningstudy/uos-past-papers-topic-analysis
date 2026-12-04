@@ -1,0 +1,63 @@
+subject,topic,papers_with_topic,total_papers,share_percent
+Programming Fundamentals,Arrays (1-D/2-D),10,10,100
+Programming Fundamentals,Functions & parameters,10,10,100
+Programming Fundamentals,Loops (for/while/do-while),9,10,90
+Programming Fundamentals,Structures,9,10,90
+Programming Fundamentals,Pointers,8,10,80
+Programming Fundamentals,Operators & expressions,8,10,80
+Programming Fundamentals,Switch/if-else/conditions,7,10,70
+Programming Fundamentals,Recursion,5,10,50
+Programming Fundamentals,Data types & variables,5,10,50
+Programming Fundamentals,Strings,3,10,30
+Programming Fundamentals,Algorithm / flowchart,2,10,20
+Programming Fundamentals,Compiler / interpreter / translators,1,10,10
+Object Oriented Programming,Constructors & destructors,14,14,100
+Object Oriented Programming,Inheritance (types),13,14,93
+Object Oriented Programming,Polymorphism / virtual functions,11,14,79
+Object Oriented Programming,Abstract classes & interfaces,11,14,79
+Object Oriented Programming,Encapsulation / data hiding,9,14,64
+Object Oriented Programming,Operator overloading,7,14,50
+Object Oriented Programming,Exception handling,7,14,50
+Object Oriented Programming,Static members,6,14,43
+Object Oriented Programming,File handling,6,14,43
+Object Oriented Programming,Copy constructor / this pointer,5,14,36
+Object Oriented Programming,Function overloading,4,14,29
+Object Oriented Programming,Friend functions / classes,4,14,29
+Object Oriented Programming,Templates,3,14,21
+Object Oriented Programming,Composition / aggregation / association,2,14,14
+Digital Logic Design,Number systems & conversion,12,12,100
+Digital Logic Design,Logic gates / universal gates,12,12,100
+Digital Logic Design,"Codes (BCD, Gray, Excess-3, parity)",12,12,100
+Digital Logic Design,Complements (1s/2s) & signed numbers,12,12,100
+Digital Logic Design,Boolean algebra & De Morgan,11,12,92
+Digital Logic Design,SOP / POS forms,11,12,92
+Digital Logic Design,Multiplexers / decoders / encoders,11,12,92
+Digital Logic Design,Flip-flops & latches,11,12,92
+Digital Logic Design,Adders & subtractors,10,12,83
+Digital Logic Design,K-map minimisation,8,12,67
+Digital Logic Design,Counters,5,12,42
+Digital Logic Design,Registers / shift registers,4,12,33
+Digital Logic Design,Comparators,2,12,17
+Operating Systems,"CPU scheduling (FCFS, SJF, RR, priority)",8,8,100
+Operating Systems,"Deadlock (conditions, Banker's)",8,8,100
+Operating Systems,"Synchronisation (semaphores, critical section)",8,8,100
+Operating Systems,Paging & page replacement,7,8,88
+Operating Systems,Virtual memory / thrashing,7,8,88
+Operating Systems,Threads,7,8,88
+Operating Systems,Process & PCB / states,6,8,75
+Operating Systems,Segmentation / fragmentation,6,8,75
+Operating Systems,System calls / OS services,6,8,75
+Operating Systems,"OS types (batch, time-sharing, real-time)",5,8,63
+Operating Systems,File systems,3,8,38
+Operating Systems,Disk scheduling,3,8,38
+Discrete Structures,Graphs & trees,7,7,100
+Discrete Structures,Logic & truth tables,6,7,86
+Discrete Structures,Sets & set operations,6,7,86
+Discrete Structures,"Relations (reflexive, symmetric, transitive)",6,7,86
+Discrete Structures,"Functions (one-one, onto)",6,7,86
+Discrete Structures,Predicates & quantifiers,5,7,71
+Discrete Structures,Proof techniques & induction,5,7,71
+Discrete Structures,Recurrence relations / sequences,5,7,71
+Discrete Structures,Counting (permutations & combinations),4,7,57
+Discrete Structures,Matrices,3,7,43
+Discrete Structures,Probability,2,7,29
